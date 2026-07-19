@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1.0">
+      <title>🎁 Birthday Gift</title>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="css/gift.css">
+   </head>
+   <body>
+      <audio id="birthdayMusic" autoplay>
+         <source src="music/birthday.mp3" type="audio/mpeg">
+      </audio>
+      <div class="overlay"></div>
+      <div id="particles"></div>
+      <h1>🎁 A Special Gift For You 🎁</h1>
+      <div id="giftBox">
+         <img src="images/gift-closed.png" id="gift">
+         <img src="images/gift-bottom.png" id="giftBottom">
+         <img src="images/gift-lid.png" id="giftLid">
+         <img src="images/gift.png" id="friendPhoto">
+      </div>
+      <div id="message">
+         <h2>Happy Birthday Devendar ❤️</h2>
+         <p>
+            Every friendship is a gift...
+            but having a friend like you is priceless.
+            May this year bring you success,
+            good health,
+            happiness,
+            and endless memories.
+            🎂🎉❤️
+         </p>
+         <button
+            id="continueBtn"
+            onclick="nextPage()">
+         💌 Read My Letter
+         </button>
+      </div>
+      <script src="js/gift.js"></script>
+   </body>
+</html>

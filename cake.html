@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>🎂 Cut The Birthday Cake</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/cake.css">
+
+</head>
+
+<body>
+
+    <!-- Cake Cutting Sound -->
+    <audio id="cutSound" preload="auto">
+        <source src="music/birthday.mp3" type="audio/mpeg">
+        <!-- If you don't have cake-cut.mp3, replace with:
+        <source src="music/birthday.mp3" type="audio/mpeg">
+        -->
+    </audio>
+
+    <!-- Dark Overlay -->
+    <div class="overlay"></div>
+
+    <!-- Balloons -->
+    <img src="images/balloon1.png" class="balloon b1" alt="Balloon">
+
+    <img src="images/balloon2.png" class="balloon b2" alt="Balloon">
+
+    <img src="images/balloon3.png" class="balloon b3" alt="Balloon">
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <h1>Happy Birthday</h1>
+
+        <h2>🎂 Devendar 🎂</h2>
+
+        <div id="cakeContainer">
+
+            <img src="images/cake.png"
+                 id="cake"
+                 alt="Cake">
+
+            <img src="images/cake-left.png"
+                 id="cakeLeft"
+                 alt="Cake Left">
+
+            <img src="images/cake-right.png"
+                 id="cakeRight"
+                 alt="Cake Right">
+
+        </div>
+
+        <br>
+
+        <img src="images/knife.png"
+             id="knife"
+             draggable="false"
+             alt="Knife">
+
+        <p id="instruction">
+            Hold the left mouse button and drag the knife across the cake 🎉
+        </p>
+
+    </div>
+
+    <!-- Load JavaScript LAST -->
+    <script src="js/cake.js"></script>
+
+</body>
+
+</html>
